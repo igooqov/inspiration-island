@@ -16,7 +16,7 @@ let island,
 document.title = `${profile.title} · 个人作品集`;
 const brand = document.querySelector('.brand > span:last-child');
 if (brand) brand.innerHTML = `${escapeHTML(profile.title)}<small>${escapeHTML(profile.subtitle || 'A WORLD OF CURIOSITY')}</small>`;
-document.querySelector('.welcome h1').innerHTML = `欢迎来到<br /><span>${escapeHTML(profile.title)}<span class="title-dot">。</span></span>`;
+document.querySelector('.welcome h1').innerHTML = `欢迎来到${escapeHTML(profile.name)}的<br /><span>${escapeHTML(profile.title)}<span class="title-dot">。</span></span>`;
 document.querySelector('.welcome-story').textContent = profile.intro || `你好，我是${profile.name}。欢迎来看看我的作品与经历。`;
 document.querySelector('meta[name="description"]').content = profile.intro || `${profile.name}的个人作品集`;
 $("world").setAttribute('aria-label', `${profile.title}三维场景`);
