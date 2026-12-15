@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "profile": {
+  "name": "高心妍",
+  "title": "灵感漫游岛",
+  "subtitle": "内容增长·影视制片·AI实践·统筹执行",
+  "intro": "一个电影学院本科生，怎么去干内容运营了？\n\n其实，她只是一个进阶中的文娱产业全能手。从影视到音乐，从校园到社会，不仅能完成现实项目的策划落地，也要玩转脑洞大开的 AIGC 创意。\n\n和高心妍的灰色分身一起，走近每一件作品。",
+  "links": []
+ },
+ "modules": [
+  {
+   "id": "growth",
+   "name": "内容运营与增长",
+   "short": "增长营地",
+   "kind": "projects",
+   "intro": "一端是平台侧的内容运营，一端是从 0 起号的自媒体账号实践。用选题和数据，把内容送到对的人面前。",
+   "items": [
+    {
+     "title": "太合音乐 · 海外内容运营",
+     "kicker": "2026.05–2026.09｜太合音乐集团 版权商务部 海外运营实习生",
+     "summary": "负责海外社媒短视频栏目策划、Spotify 投放分析与流媒体内容运营，把「选歌—文案—提报—上线」跑成一套可复用的流程。",
+     "metrics": [
+      {
+       "value": "300%+",
+       "label": "栏目优化后平均播放量提升"
+      },
+      {
+       "value": "500%+",
+       "label": "栏目优化后平均点赞量提升"
+      },
+      {
+       "value": "4000+",
+       "label": "Spotify DM 投放分析样本（首）"
+      },
+      {
+       "value": "89 条",
+       "label": "累计完成歌曲推荐"
+      },
+      {
+       "value": "5 个",
+       "label": "策划上线 Apple Music 歌单"
+      }
+     ],
+     "chapters": [
+      {
+       "title": "内容增长",
+       "text": "独立策划短视频栏目，按数据复盘反推选题与发布节奏，优化后平均播放量提升 300%+、点赞量提升 500%+。",
+       "images": [
+        {
+         "src": "/assets/tahe-video.jpg",
+         "caption": "太合音乐海外视频账号主页：2057 条视频、30.6K 订阅"
+        },
+        {
+         "src": "/assets/tahe-ig.jpg",
+         "caption": "太合音乐 Instagram 账号主页：短视频栏目的日常发布位"
+        }
+       ]
+      },
+      {
+       "title": "数据分析",
+       "text": "针对 Spotify Discovery Mode 投放做专项分析，样本覆盖 4000 余首歌曲，产出分析报告与投放优化建议。",
+       "images": [
+        {
+         "src": "/assets/spotify-dm.jpg",
+         "caption": "Spotify Discovery Mode 投放数据表：逐首歌曲的投放状态与流量字段"
+        }
+       ]
+      },
+      {
+       "title": "平台运营",
+       "text": "独立梳理流媒体内容运营流程，覆盖歌曲筛选、文案撰写、资源提报与上线跟进；累计完成 89 条歌曲推荐，策划上线 5 个 Apple Music 歌单。",
+       "images": [
+        {
+         "src": "/assets/am-summer.jpg",
+         "caption": "Apple Music「太合辑 11 · 每个暑假都有一首歌」"
+        },
+        {
+         "src": "/assets/am-hiphop.jpg",
+         "caption": "Apple Music「太合辑 12 · 每种态度都有一句说唱」"
+        },
+        {
+         "src": "/assets/am-huyanbin.jpg",
+         "caption": "Apple Music 演出曲目单：胡彦斌《是一场烟火·刹那》巡演"
+        },
+        {
+         "src": "/assets/flo-xusong.jpg",
+         "caption": "韩国 FLO 平台许嵩专题歌单「唱着小夜曲的吟唱诗人，许嵩」"
+        }
+       ]
+      },
+      {
+       "title": "资源统筹",
+       "text": "牵头许嵩《安泊猜想》、Joshua《耳朵》的海外宣推，协调 5 大音乐平台、3 大自有社媒与 50+ 项宣发资源，输出资源排期与预估资源反馈表。",
+       "images": [
+        {
+         "src": "/assets/xu-feedback.jpg",
+         "caption": "《安泊猜想》海外预估资源反馈表：按平台、资源位、排期逐项对齐"
+        },
+        {
+         "src": "/assets/xu-res-1.jpg",
+         "caption": "资源展示（发行）：Apple Music 歌单封面，C-Pop 与国语流行重点位"
+        },
+        {
+         "src": "/assets/xu-res-2.jpg",
+         "caption": "资源展示（发行）：Apple Music 首页与 C-Pop 频道 BANNER"
+        },
+        {
+         "src": "/assets/shu-ears.jpg",
+         "caption": "Joshua《耳朵》全平台上线宣发物料（2026.07.23）"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "小红书 · 自媒体账号运营",
+     "kicker": "自运营｜艺术教育 + 娱乐 两个账号",
+     "summary": "自己从 0 起号的两个内容账号：一个做艺术教育与升学的垂类内容，一个做娱乐赛道；合计浏览量约 240w。",
+     "metrics": [
+      {
+       "value": "4.7w+",
+       "label": "艺术教育账号 · 累计赞藏"
+      },
+      {
+       "value": "1.7w",
+       "label": "娱乐账号 · 累计赞藏"
+      },
+      {
+       "value": "240w+",
+       "label": "两号合计浏览量"
+      }
+     ],
+     "chapters": [
+      {
+       "title": "艺术教育账号",
+       "text": "面向艺考与艺术升学人群做选题与表达，把专业信息翻译成同龄人愿意读完、愿意收藏的内容，跑出垂类爆款，账号累计获赞与收藏 4.7w+。",
+       "url": "https://xhslink.com/o/8r1vF3xDAJa",
+       "urlLabel": "打开小红书主页",
+       "images": [
+        {
+         "src": "/assets/xhs-art-edu.jpg",
+         "caption": "艺考垂类爆款笔记：单篇 3.4w 赞、5010 收藏、783 评论"
+        },
+        {
+         "src": "/assets/xhs-art-edu-2.jpg",
+         "caption": "口播视频《打破信息差：文化生想学传媒？》：1.5 万浏览、1545 赞、716 收藏"
+        }
+       ]
+      },
+      {
+       "title": "娱乐账号",
+       "text": "以兴趣起号的娱乐内容账号，没有投放也没有运营计划，却在娱乐赛道意外跑出爆款，累计获赞与收藏 1.7w——验证了热点响应与情绪共鸣的判断可以迁移。",
+       "url": "https://xhslink.com/o/9AFhMXa8Snx",
+       "urlLabel": "打开小红书主页",
+       "images": [
+        {
+         "src": "/assets/xhs-ent.jpg",
+         "caption": "娱乐赛道爆款笔记：单篇赞和收藏 7792、评论 385"
+        }
+       ]
+      }
+     ],
+     "metricsLayout": "xhs"
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "name": "影视制片与创作",
+   "short": "影视营地",
+   "kind": "gallery",
+   "intro": "写-拍-剪，把创意变成可观看的影像。",
+   "items": [
+    {
+     "title": "《夜游神儿》",
+     "kicker": "制片作品｜剧情 / 悬疑",
+     "summary": "点击「查看作品」可在新片场观看成片。",
+     "image": "/assets/yeyoushener.jpg",
+     "alt": "《夜游神儿》黑白画面：昏暗室内点烟的手部特写",
+     "url": "https://www.xinpianchang.com/a13638854?from=webShare&channel=copyLink&token=1WqdR32E2UXr2aWNd01pbCay"
+    },
+    {
+     "title": "《夏日狂想》",
+     "kicker": "制片作品｜剧情 / 喜剧",
+     "summary": "点击「查看作品」可在百度网盘观看成片。",
+     "image": "/assets/xiari-kuangxiang.jpg",
+     "alt": "《夏日狂想》画面：草地上散落彩色气球，女孩坐在中间",
+     "url": "https://pan.baidu.com/s/19MrLDZg8t9KCeCs88--cYw?pwd=q38s"
+    },
+    {
+     "title": "《管道尽头的春天》",
+     "kicker": "制片作品｜剧情 / 亲情",
+     "summary": "点击「查看作品」可在百度网盘观看成片。",
+     "image": "/assets/guandao-chuntian.jpg",
+     "alt": "《管道尽头的春天》画面：女孩与绿色玩偶人对视，字幕“为什么要把你的孩子送给我”",
+     "url": "https://pan.baidu.com/s/1oSJjKUbxwfwXYX3qV78_iw?pwd=1019"
+    },
+    {
+     "title": "《不死亡芭比粉》",
+     "kicker": "导演作品｜儿童 / 亲情｜兼编剧、后期",
+     "summary": "点击「查看作品」可在新片场观看成片。",
+     "image": "/assets/busiwang-babifen.jpg",
+     "alt": "《不死亡芭比粉》片名用手写粉色字写在作业本与彩笔之上",
+     "url": "https://www.xinpianchang.com/a13638828?from=webShare&channel=copyLink&token=3VSdhU1wqnyd3AuzHF2J0IeG"
+    },
+    {
+     "title": "《质·语》",
+     "kicker": "执行导演｜“质因·记忆”国际新媒体艺术展 开场跨媒体表演装置",
+     "summary": "担任执行导演。",
+     "image": "/assets/zhiyu.jpg",
+     "alt": "《质·语》演出现场：舞台光影、机械臂与人群剪影",
+     "hideSummary": true
+    },
+    {
+     "title": "北京市公务员招录宣传片",
+     "kicker": "商业项目｜政务宣传片",
+     "summary": "负责文案与脚本策划。",
+     "image": "/assets/zhaokao-1.jpg",
+     "alt": "北京市公务员招录宣传片画面：晨光中的城楼与水面倒影，字幕“当第一缕晨光掠过天际”"
+    },
+    {
+     "title": "短剧《美丽定制公式》",
+     "kicker": "商业项目｜短剧",
+     "summary": "主要负责剧本策划与校对。",
+     "image": "/assets/meili-gongshi.jpg",
+     "alt": "短剧《美丽定制公式》海报"
+    },
+    {
+     "title": "康师傅 Premium 泡面 B 站广告",
+     "kicker": "商业项目｜品牌广告",
+     "summary": "负责脚本、分镜与拍摄执行。",
+     "image": "/assets/kangshifu.jpg",
+     "alt": "康师傅 Premium 泡面 B 站广告画面：餐盘中铺满拌面与配菜，竖排字幕“泡面要显贵”"
+    }
+   ]
+  },
+  {
+   "id": "aigc",
+   "name": "AIGC 创意与产品",
+   "short": "AI 营地",
+   "kind": "gallery",
+   "intro": "把 AI 当作创作与产品的协作工具，从内容生成走到可落地的产品。",
+   "items": [
+    {
+     "title": "映像空间 · AIGC 短剧策划",
+     "kicker": "2025.09–2025.12｜北京映像空间文化传媒 · AIGC 策划部实习生",
+     "summary": "参与 AI 出海短剧《Siren's Bloody Tears》等多部 AIGC 短剧的策划与制作，负责文案撰写、脚本策划与分镜设计，跟进从分镜到成片的制作排期。",
+     "image": "/assets/siren-poster.jpg",
+     "alt": "AI 出海短剧《Siren's Bloody Tears》海报",
+     "images": [
+      {
+       "src": "/assets/siren-storyboard.jpg",
+       "caption": "《Siren's Bloody Tears》分镜与制作排期表"
+      }
+     ]
+    },
+    {
+     "title": "NovelFlow · AI 视觉小说创作产品",
+     "kicker": "第十一届「薪火杯」创新创业大赛｜创意总监",
+     "summary": "基于 Coze 工作流、AI 智能体与互动社区的一站式视觉小说创作产品。作为创意总监，负责项目概述、行业趋势及供需痛点分析，主导示范作品的世界观、角色与多分支剧情设计。",
+     "images": [
+      {
+       "src": "/assets/novelflow-1.jpg",
+       "caption": "项目书：创作端与玩家端的供需痛点分析"
+      },
+      {
+       "src": "/assets/novelflow-2.jpg",
+       "caption": "项目书：NovelFlow 应用效果 UI 与社区运营策略"
+      },
+      {
+       "src": "/assets/novelflow-3.jpg",
+       "caption": "项目书：AI 自由对话交互系统设计"
+      }
+     ]
+    },
+    {
+     "title": "《再救一次》",
+     "kicker": "AI 剧情动画短片｜制片",
+     "summary": "AI 剧情动画短片，担任制片。",
+     "posterLarge": true,
+     "image": "/assets/rescue-poster.jpg",
+     "alt": "AI 剧情动画短片《再救一次》主海报",
+     "metrics": [
+      {
+       "value": "3分06秒",
+       "label": "成片时长"
+      },
+      {
+       "value": "23 个",
+       "label": "分镜 · 全程无台词"
+      },
+      {
+       "value": "4 人",
+       "label": "团队 · 3 天完成"
+      }
+     ],
+     "images": [
+      {
+       "src": "/assets/rescue-1.jpg",
+       "caption": "《再救一次》项目书：基本信息与故事梗概"
+      },
+      {
+       "src": "/assets/rescue-2.jpg",
+       "caption": "《再救一次》核心角色设定"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "events",
+   "name": "项目统筹与执行",
+   "short": "执行营地",
+   "kind": "gallery",
+   "intro": "把策划落到现场：从舞台节目的创意统筹，到百人社群的运营与外联。",
+   "items": [
+    {
+     "title": "ISFVF「疯狂动物城」主题节目",
+     "kicker": "第 24 届国际学生影视作品展（ISFVF）策划编导组｜独立导演",
+     "summary": "独立导演「疯狂动物城」主题节目，从创意、编舞、混音到服装与舞美一手统筹；舞台视频全平台浏览量破 40 万，互动量 1 万+。",
+     "image": "/assets/isfvf-1.jpg",
+     "alt": "ISFVF「疯狂动物城」主题节目舞台全景",
+     "images": [
+      {
+       "src": "/assets/isfvf-2.jpg",
+       "caption": "蓝色追光下的齐舞现场"
+      },
+      {
+       "src": "/assets/isfvf-bili.jpg",
+       "caption": "B站舞台视频截图（36.7 万播放、7036 赞）"
+      }
+     ],
+     "metrics": [
+      {
+       "value": "40w+",
+       "label": "舞台视频全平台浏览量"
+      },
+      {
+       "value": "1w+",
+       "label": "全平台互动量"
+      }
+     ],
+     "url": "https://b23.tv/W64dRKJ",
+     "linkLabel": "观看舞台视频（B站）"
+    },
+    {
+     "title": "UWA 潮舞社 & WM 街舞社 · 联合副社长",
+     "kicker": "校园社团｜运营与外联",
+     "summary": "负责日常运营与外联对接：策划招新、考核、公开课并做成员反馈调研，社群规模 400–500 人；建联 DanceWill 高校联盟，落地 Kpop 随舞、联合 showcase、中国大学生「金辰奖」典礼等大型活动。",
+     "image": "/assets/club-stage.jpg",
+     "alt": "联合 showcase 舞台合影",
+     "images": [
+      {
+       "src": "/assets/club-group.jpg",
+       "caption": "舞社排练厅成员大合影"
+      }
+     ],
+     "metrics": [
+      {
+       "value": "400–500",
+       "label": "社群规模（人）"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
