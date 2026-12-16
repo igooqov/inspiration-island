@@ -13,7 +13,7 @@ let island,
   started = false,
   toastTimer,
   webglFailed = false;
-document.title = `${profile.title} · 个人作品集`;
+document.title = `${profile.title}·${profile.name}个人作品集`;
 const brand = document.querySelector('.brand > span:last-child');
 if (brand) brand.innerHTML = `${escapeHTML(profile.title)}<small>${escapeHTML(profile.subtitle || 'A WORLD OF CURIOSITY')}</small>`;
 document.querySelector('.welcome h1').innerHTML = `欢迎来到${escapeHTML(profile.name)}的<br /><span>${escapeHTML(profile.title)}<span class="title-dot">。</span></span>`;
